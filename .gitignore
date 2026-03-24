@@ -1,0 +1,12 @@
+# Ignore environment variables
+.env
+.env.local
+.env.*
+env
+env.local
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+node_modules
